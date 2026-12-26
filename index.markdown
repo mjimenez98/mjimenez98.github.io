@@ -2,70 +2,57 @@
 title: Miguel Jimenez
 layout: index
 about: |
-  Senior Computer Science Student at Concordia University. I have interned twice at [GitHub](https://github.com){:target="_blank"} and once at the Montreal start-up [E-Panneur](https://e-panneur.ca){:target="_blank"} as a Rails web developer. 
-  I have developed a special relationship with REST, APIs and building and coming up with exciting ideas. I like to think this software development path started when my godfather gave me a PlayStation 2 🎮 when I was 5. Since then, I have not stopped playing video games, which led me to create and think of spin-offs and mods I could write. And to be able to do that I needed to know how to code, so here I am 🙋‍♂️️. 
-  > 
-  Besides coding and video games, music, movies, traveling and soccer are my jam.
+  Software Engineer at GitHub. I have worked across product and platform engineering, building with customers in mind and creating systems that scale reliably. Along the way, I have grown especially fond of Ruby on Rails, Go, APIs, and distributed systems.
+  >
+  Wherever I go, wether I am building software, talking about video games and movies, or travelling or anything else, I always try to have fun, enjoy what I do, and keep moving forward towards the next goals.
 timeline:
-  - title: Software Engineering Intern - Sponsors
+  - title: Software Engineer III
     subtitle: |
       [GitHub](https://github.com){:target="_blank"} - Montreal, Quebec (Remote)
-    year: Jun 2020 - Aug 2020
+    year: Dec 2022 - Present
     description: |
-      • Designed and created a Slack bot that allows more than 500 developers to interact with merge queues via Slack.
+      • Led a team of 5 engineers in moving webhook delivery storage from MySQL to Cosmos DB, a scalable store for more than 110B deliveries per month with about 20% storage growth each month.
       >
-      • Sketched and implemented over 5 responses for the bot using the Slack's Block Kit Builder. These included multiple formats like modals, attachments and messages.
+      • Deduplicated webhook payload storage by storing each event once instead of per delivery, cutting Azure Blob Storage uploads by 71%, from 112.5K to 32.9K operations per second.
       >
-      • Among the features developed, there were obtaining the state of the queue, and adding pull requests to the queue using Slack commands and modals. These are actions that are used on a daily basis for almost every deployment.
+      • Designed a new webhook delivery and redelivery API that is projected to remove up to 7.4% of enqueue operations (about 2.4K of the 33K messages per second).
       >
-      • Maintained aspects of GitHub Sponsors including adding measures in the onboarding process to comply with OFAC policies.
-      >
-      • Technologies: Ruby on Rails, HTML, CSS, TypeScript, Express, Slack Web API.
-  - title: Software Engineering Intern - Marketplace
+      • Raised the Webhooks UI from a D to a C on Microsoft Accessibility Standards (MAS) by revamping the UI as the Accessibility Champion for Webhooks.
+    # teams:
+    #   - entry:
+    #     - name: Webhooks and Live Updates
+    #     - period: Feb 2024 - Present
+    #   - entry:
+    #     - name: GitHub Sponsors
+    #     - period: Dec 2022 - Feb 2024
+  - title: Software Engineer II
     subtitle: |
-      [GitHub](https://github.com){:target="_blank"} - San Francisco, California
-    year: Jun 2019 - Aug 2019
+      [GitHub](https://github.com){:target="_blank"} - Toronto, Ontario (Remote)
+    year: Dec 2021 - Dec 2022
     description: |
-      • Created a RESTful microservice to categorize more than 150 GitHub Apps using machine learning. This has made the number of apps in Marketplace double. 
+      • Led and developed Bulk Sponsorships for GitHub Sponsors, managing the project, communicating with different stakeholders and driving alignment.
       >
-      • Wrote unit tests to safeguard the service's expected behavior. 
+      • Served as mentor for an intern over the course of 10 weeks, developing the curriculum of the internship, tracking progress throughout the program and pairing on code.
       >
-      • Managed the project along with my team by creating and tracking issues, prioritizing tasks and evaluating results. 
+      • Worked on implementing a fraud detection system which has caught more than 2,000 malicious actors.
       >
-      • Technologies: Ruby on Rails, HTML, CSS, GraphQL, MySQL, Docker, Kubernetes.
-  - title: Amazon Student Prime Ambassador (Contract)
+      • Lead the Sponsorship Checkout redesign by working closely with Design, which reduced the number of support tickets received.
+    # teams:
+    #   - entry:
+    #     - name: GitHub Sponsors
+    #     - period: Dec 2021 - Dec 2022
+  - title: Software Engineer
     subtitle: |
-      [Student Life Network & Parent Life Network](https://accounts.studentlifenetwork.com/){:target="_blank"} - Montreal, Quebec
-    year: Aug 2018 - Feb 2019
+      [GitHub](https://github.com){:target="_blank"} - Toronto, Ontario (Remote)
+    year: Jul 2021 - Dec 2021
     description: |
-      • Increased awareness of the Prime Student membership and its benefits to students by having more than 250 interactions every week.
+      • Within 3 months, lead and developed enabling transaction metadata on sponsorships. This GitHub Sponsors feature has been used for over 200 sponsorships and by organizations like Netlify.
       >
-      • Hosted and partnered with clubs and associations to create over 15 events on campus.
+      • Implemented the 'Sponsor' badge on Issues and Pull Requests which extended the visibility of sponsorships to more than 500K entries. This was done while avoiding N+1s and long queries so it is performant for the up to 50K requests per minute received.
       >
-      • Used a marketing approach of digital, experiential, and peer-to-peer tactics to reach as many students as possible.
-  - title: Software Intern
-    subtitle: |
-      [E-Panneur](https://e-panneur.ca){:target="_blank"} - Montreal, Quebec
-    year: May 2017 - Aug 2017
-    description: |
-      • Developed a RESTful web service with tools for administrators to manage incoming orders and shipments.
-      >
-      • Processed data to develop a dashboard with graphs and tables for clear financial statements.
-      >
-      • Worked closely with founder and engineering lead in an open concept environment, which allowed to learn about management, customer service, innovation and setting short, medium and long-term goals.
-      >
-      • Technologies: Ruby on Rails, JavaScript, HTML, CSS, MySQL, Git, JIRA.
-  - title: Bachelor of Computer Science
-    subtitle: Concordia University - Montreal, Quebec
-    year: Sep 2016 - May 2021
-    description: |
-      • In 2018, at the hackathon [ConUHacks](https://conuhacks.io){:target="_blank"} III, made calls to different APIs to recommend 
-      activities based on geolocation.
-      >
-      • In 2017, At the hackathon [ConUHacks](https://conuhacks.io){:target="_blank"} II, built a Twitter bot that would scan tweets containing 
-      a hashtag, and reply to them.
-      >
-      • In freshman year, participated in the student club [Space Concordia](https://spaceconcordia.github.io){:target="_blank"} where
-      I redesigned and implemented an interface (GUI) used for visualizing and controlling a space rover for the 
-      [University Rover Challenge](http://urc.marssociety.org){:target="_blank"} (URC).
+      • Updated documentation at the team, department and org levels for onboarding, first responder, on-call, troubleshooting and making updates to the data warehouse.
+    # teams:
+    #   - entry:
+    #     - name: GitHub Sponsors
+    #     - period: Jul 2021 - Dec 2021
 ---
