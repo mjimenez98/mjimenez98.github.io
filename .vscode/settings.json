@@ -1,0 +1,8 @@
+{
+  "liquid.config.method": "workspace",
+  "liquid.engine": "jekyll",
+  "files.associations": {
+    "**/_includes/*.html": "liquid",
+    "**/_layouts/*.html": "liquid"
+  }
+}
