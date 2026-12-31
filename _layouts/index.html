@@ -57,7 +57,16 @@ layout: default
             <div class="timeline-content">
               <h4>{{ item.title }}</h4>
               <h5>{{ item.subtitle | markdownify }}</h5>
-              <h6>{{ item.year }}</h6>
+              {% if item.teams %}
+                <ul class="timeline-teams">
+                  {% for team in item.teams %}
+                    <li>
+                      <span class="timeline-team-name">{{ team.name }}</span>
+                      <span class="timeline-team-period">{{ team.period }}</span>
+                    </li>
+                  {% endfor %}
+                </ul>
+              {% endif %}
               <div class="text-justify">
                 <p>{{ item.description | markdownify }}</p>
               </div>
