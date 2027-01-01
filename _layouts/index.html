@@ -55,7 +55,7 @@ layout: default
         {% assign timeline_id = category[0] | slugify | prepend: 'timeline-' %}
         <a class="nav-item nav-link{% if forloop.first %} active{% endif %}" id="{{ timeline_id }}-tab"
           data-toggle="pill" href="#{{ timeline_id }}" role="tab" aria-controls="{{ timeline_id }}"
-          aria-selected="{{ forloop.first }}">{{ category[0] | escape }}</a>
+          aria-selected="{{ forloop.first }}">{{ category[0] | replace: 'Full-time Employment', 'Work' | escape }}</a>
       {% endfor %}
     </div>
     <div class="tab-content mt-4">
@@ -66,15 +66,15 @@ layout: default
           <div class="row">
             <div class="timeline">
               {% for item in category[1] %}
-                <div class="timeline-container timeline-card-{% cycle timeline_id: 'left', 'right' %}">
+                <div class="timeline-container">
                   <div class="timeline-content">
-                    <h4>{{ item.title }}</h4>
-                    <h5>{{ item.subtitle | markdownify }}</h5>
-                    {% if item.period %}
-                      <div class="timeline-period">
-                        <span class="timeline-team-period">{{ item.period }}</span>
-                      </div>
-                    {% endif %}
+                    <div class="timeline-heading">
+                      <h3>{{ item.title }}</h3>
+                      {% if item.period %}
+                        <span class="timeline-entry-period">{{ item.period }}</span>
+                      {% endif %}
+                    </div>
+                    <div class="timeline-subtitle">{{ item.subtitle | markdownify }}</div>
                     {% if item.teams %}
                       <ul class="timeline-teams">
                         {% for team in item.teams %}
@@ -85,9 +85,11 @@ layout: default
                         {% endfor %}
                       </ul>
                     {% endif %}
-                    <div class="text-justify">
-                      {{ item.description | markdownify }}
-                    </div>
+                    <ul class="timeline-achievements">
+                      {% for achievement in item.description %}
+                        <li>{{ achievement | markdownify }}</li>
+                      {% endfor %}
+                    </ul>
                   </div>
                 </div>
               {% endfor %}
