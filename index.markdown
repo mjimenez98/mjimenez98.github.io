@@ -6,7 +6,7 @@ about: |
   >
   Wherever I go, whether I am building software, talking about video games and movies, or travelling or anything else, I always try to have fun, enjoy what I do, and keep moving forward towards the next goals.
 timelines:
-  Full-time Employment:
+  Work:
   - title: Software Engineer III
     subtitle: |
       [GitHub](https://github.com){:target="_blank"} - Montreal, Quebec (Remote)
@@ -30,7 +30,7 @@ timelines:
       [GitHub](https://github.com){:target="_blank"} - Toronto, Ontario (Remote)
     description:
       - >-
-        Led and developed Bulk Sponsorships for GitHub Sponsors, managing the project, communicating with different stakeholders and driving alignment.
+        Led and developed [Bulk Sponsorships](https://blog.github.com/open-source/maintainers/whats-new-with-github-sponsors/){:target="_blank"} for GitHub Sponsors, managing the project, communicating with different stakeholders and driving alignment.
       - >-
         Served as mentor for an intern over the course of 10 weeks, developing the curriculum of the internship, tracking progress throughout the program and pairing on code.
       - >-
@@ -45,7 +45,7 @@ timelines:
       [GitHub](https://github.com){:target="_blank"} - Toronto, Ontario (Remote)
     description:
       - >-
-        Within 3 months, led and developed enabling transaction metadata on sponsorships. This GitHub Sponsors feature has been used for over 200 sponsorships and by organizations like Netlify.
+        Within 3 months, led and developed enabling [transaction metadata](https://docs.github.com/en/sponsors/receiving-sponsorships-through-github-sponsors/viewing-your-sponsors-and-sponsorships#about-transaction-metadata){:target="_blank"} on sponsorships. This GitHub Sponsors feature has been used for over 200 sponsorships and by organizations like Netlify.
       - >-
         Implemented the 'Sponsor' badge on Issues and Pull Requests which extended the visibility of sponsorships to more than 500K entries. This was done while avoiding N+1s and long queries so it is performant for the up to 50K requests per minute received.
       - >-
@@ -66,8 +66,6 @@ timelines:
         Among the features developed, there were obtaining the state of the queue, and adding pull requests to the queue using Slack commands and modals. These are actions that are used on a daily basis for almost every deployment.
       - >-
         Maintained aspects of GitHub Sponsors including adding measures in the onboarding process to comply with OFAC policies.
-      - >-
-        Technologies: Ruby on Rails, HTML, CSS, TypeScript, Express, Slack Web API.
     period: Jun 2020 - Aug 2020
     teams:
       - name: GitHub Sponsors
@@ -81,14 +79,12 @@ timelines:
         Wrote unit tests to safeguard the service's expected behavior.
       - >-
         Managed the project along with my team by creating and tracking issues, prioritizing tasks and evaluating results.
-      - >-
-        Technologies: Ruby on Rails, HTML, CSS, GraphQL, MySQL, Docker, Kubernetes.
     period: Jun 2019 - Aug 2019
     teams:
       - name: GitHub Marketplace
   - title: Software Intern
     subtitle: |
-      [E-Panneur](https://e-panneur.ca){:target="_blank"} - Montreal, Quebec
+      [E-Panneur](https://pitchbook.com/profiles/company/118485-01){:target="_blank"} - Montreal, Quebec
     description:
       - >-
         Developed a RESTful web service with tools for administrators to manage incoming orders and shipments.
@@ -96,13 +92,11 @@ timelines:
         Processed data to develop a dashboard with graphs and tables for clear financial statements.
       - >-
         Worked closely with founder and engineering lead in an open concept environment, which allowed to learn about management, customer service, innovation and setting short, medium and long-term goals.
-      - >-
-        Technologies: Ruby on Rails, JavaScript, HTML, CSS, MySQL, Git, JIRA.
     period: May 2017 - Aug 2017
   Other:
   - title: Amazon Student Prime Ambassador (Contract)
     subtitle: |
-      [Student Life Network & Parent Life Network](https://accounts.studentlifenetwork.com/){:target="_blank"} - Montreal, Quebec
+      [Student Life Network & Parent Life Network](https://studentlifenetwork.55rush.com/hq){:target="_blank"} - Montreal, Quebec
     description:
       - >-
         Increased awareness of the Prime Student membership and its benefits to students by having more than 250 interactions every week.
@@ -119,6 +113,6 @@ timelines:
       - >-
         In 2017, At the hackathon [ConUHacks](https://conuhacks.io){:target="_blank"} II, built a Twitter bot that would scan tweets containing a hashtag, and reply to them.
       - >-
-        In freshman year, participated in the student club [Space Concordia](https://spaceconcordia.github.io){:target="_blank"} where I redesigned and implemented an interface (GUI) used for visualizing and controlling a space rover for the [University Rover Challenge](http://urc.marssociety.org){:target="_blank"} (URC).
+        In freshman year, participated in the student club [Space Concordia](https://spaceconcordia.ca/){:target="_blank"} where I redesigned and implemented an interface (GUI) used for visualizing and controlling a space rover for the [University Rover Challenge](http://urc.marssociety.org){:target="_blank"} (URC).
     period: Sep 2016 - May 2021
 ---
