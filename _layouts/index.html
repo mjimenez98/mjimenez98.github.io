@@ -2,7 +2,7 @@
 layout: default
 ---
 <div>
-  <!--Header -->
+  {% comment %} Header {% endcomment %}
   <div class="container bg-dark mw-100 py-5">
     <div class="row align-items-center section-title">
       <div class="col-md-12">
@@ -14,25 +14,27 @@ layout: default
     </div>
   </div>
 
-  <!-- About Me -->
-  <div class="container mw-100">
-    <div class="row bg-light py-5">
-      <div class="col-md-4 text-center mb-4">
-        <img src="/images/about.png" class="rounded-circle img-about" alt="Me!">
-      </div>
-      <div class="col-md-8 px-4">
-        <div class="row">
-          <div class="col-md-6">
-            <div class="section-title">
-              <h2>About Me</h2>
-              <hr>
+  {% comment %} About Me {% endcomment %}
+  <div class="bg-light py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 text-center mb-4">
+          <img src="/images/about.png" class="rounded-circle img-about" alt="Me!">
+        </div>
+        <div class="col-md-8 px-4">
+          <div class="row">
+            <div class="col-md-6">
+              <div class="section-title">
+                <h2>About Me</h2>
+                <hr>
+              </div>
             </div>
           </div>
-        </div>
-        <div class="row">
-          <div class="col-md-12">
-            <div class="text-justify">
-              <p>{{ page.about | markdownify }}</p>
+          <div class="row">
+            <div class="col-md-12">
+              <div class="about-text text-left">
+                <p>{{ page.about | markdownify }}</p>
+              </div>
             </div>
           </div>
         </div>
@@ -40,7 +42,7 @@ layout: default
     </div>
   </div>
 
-  <!-- Timeline -->
+  {% comment %} Timeline {% endcomment %}
   <div class="container-fluid py-5">
     <div class="row justify-content-center px-3">
       <div class="col-md-6"> 
@@ -50,14 +52,16 @@ layout: default
         </div>
       </div>
     </div>
+    {% comment %} Timeline categories {% endcomment %}
     <div class="nav nav-pills justify-content-center" role="tablist" aria-label="Timeline categories">
       {% for category in page.timelines %}
         {% assign timeline_id = category[0] | slugify | prepend: 'timeline-' %}
         <a class="nav-item nav-link{% if forloop.first %} active{% endif %}" id="{{ timeline_id }}-tab"
           data-toggle="pill" href="#{{ timeline_id }}" role="tab" aria-controls="{{ timeline_id }}"
-          aria-selected="{{ forloop.first }}">{{ category[0] | replace: 'Full-time Employment', 'Work' | escape }}</a>
+          aria-selected="{{ forloop.first }}">{{ category[0] | escape }}</a>
       {% endfor %}
     </div>
+    {% comment %} Timeline content {% endcomment %}
     <div class="tab-content mt-4">
       {% for category in page.timelines %}
         {% assign timeline_id = category[0] | slugify | prepend: 'timeline-' %}

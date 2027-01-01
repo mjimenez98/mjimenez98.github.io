@@ -44,6 +44,10 @@
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
+.timeline-content a {
+  text-decoration: underline;
+}
+
 .timeline-heading {
   display: grid;
   grid-template-columns: minmax(0, 1fr) fit-content(45%);
@@ -72,11 +76,6 @@
 
 .timeline-subtitle p {
   margin-bottom: 0.75rem;
-}
-
-.timeline-subtitle a {
-  color: inherit;
-  text-decoration: underline;
 }
 
 .timeline-teams {
